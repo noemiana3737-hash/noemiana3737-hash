@@ -21,5 +21,5 @@ talleres— a no perder clientes por no contestar a tiempo.
 Consulta gratuita + diagnóstico inicial gratis del primer proceso que
 quieras automatizar, sin compromiso.
 
-🌐 Web: https://kheylaiavercel.wordpress.com
+🌐 Web: https://noemiana3737-hash.github.io
 📸 Instagram: [@noemiana40](https://www.instagram.com/noemiana40/)
